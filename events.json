@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "id": "diwali-2026",
+      "name": "Diwali 2026",
+      "enabled": true,
+      "priority": 10,
+      "from": "2026-11-05",
+      "to": "2026-11-10",
+      "emoji": "🪔",
+      "title": { "en": "Happy Diwali!", "hi": "दीपावली की हार्दिक शुभकामनाएँ!" },
+      "message": {
+        "en": "May the festival of lights bring prosperity and joy to your panchayat and your home. Warm wishes from the Panchayat Cashbook team.",
+        "hi": "दीपों का यह पर्व आपकी पंचायत और आपके घर में सुख-समृद्धि लाए। पंचायत कैशबुक परिवार की ओर से हार्दिक शुभकामनाएँ।"
+      },
+      "banner": true,
+      "popup": true
+    }
+  ]
+}

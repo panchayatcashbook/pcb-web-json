@@ -1,0 +1,29 @@
+{
+  "title": { "en": "About us", "hi": "हमारे बारे में" },
+  "intro": {
+    "en": "Panchayat Cashbook began with a simple idea: make financial record-keeping for local governance easier and more transparent. It was brought to life by dedicated technical work and a passion for community service.",
+    "hi": "पंचायत कैशबुक एक सरल विचार से शुरू हुआ: स्थानीय शासन के लिए वित्तीय रिकॉर्ड रखना आसान और पारदर्शी बनाना। इसे तकनीकी लगन और समाज सेवा की भावना से साकार किया गया।"
+  },
+  "team": [
+    {
+      "name": "Radheshyam Lohar",
+      "photo": "https://s3.panchayatcashbook.in/static-file-serve/user-rlohar.png",
+      "role": { "en": "Visionary & Founder", "hi": "दूरदर्शी और संस्थापक" },
+      "bio": {
+        "en": "Seeing the difficulty panchayats face in keeping accurate accounts, Radheshyam imagined a simple tool that removes calculation errors and improves transparency. His understanding of local governance drives our mission.",
+        "hi": "पंचायतों को सटीक हिसाब रखने में आने वाली कठिनाइयों को देखकर राधेश्याम ने एक सरल टूल की कल्पना की, जो गणना की गलतियाँ हटाए और पारदर्शिता बढ़ाए। स्थानीय शासन की उनकी समझ हमारे मिशन को दिशा देती है।"
+      }
+    },
+    {
+      "name": "Raman Lohar",
+      "photo": "https://s3.panchayatcashbook.in/static-file-serve/user-raman.png",
+      "role": { "en": "Lead Developer & Co-Founder", "hi": "मुख्य डेवलपर और सह-संस्थापक" },
+      "link": "https://ramanlohar.github.io/",
+      "linkLabel": { "en": "View Portfolio", "hi": "पोर्टफोलियो देखें" },
+      "bio": {
+        "en": "Raman turned the concept into a working web application. His focus on clean code and user experience keeps Panchayat Cashbook practical and pleasant to use.",
+        "hi": "रमन ने इस विचार को एक काम करने वाले वेब एप्लिकेशन में बदला। साफ कोड और उपयोगकर्ता अनुभव पर उनका ध्यान पंचायत कैशबुक को उपयोगी और उपयोग में आसान बनाता है।"
+      }
+    }
+  ]
+}

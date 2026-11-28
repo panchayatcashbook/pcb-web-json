@@ -1,0 +1,97 @@
+{
+  "title": { "en": "Official Documentation Center", "hi": "आधिकारिक डॉक्यूमेंटेशन केंद्र" },
+  "intro": { "en": "Everything you need to master Panchayat Cashbook. Tailored specifically for the dedicated Gram Panchayats of Madhya Pradesh.", "hi": "पंचायत कैशबुक में महारत हासिल करने के लिए सब कुछ। मध्य प्रदेश की समर्पित ग्राम पंचायतों के लिए विशेष रूप से तैयार किया गया।" },
+  "quickLinks": [
+    {
+      "id": "getting-started",
+      "icon": "rocket",
+      "title": { "en": "Getting Started", "hi": "शुरुआत करें" },
+      "desc": { "en": "Learn how to register and verify your MP Panchayat.", "hi": "जानें कि अपनी म.प्र. पंचायत को कैसे पंजीकृत और सत्यापित करें।" }
+    },
+    {
+      "id": "login-recovery",
+      "icon": "shield",
+      "title": { "en": "Secure Login & Recovery", "hi": "सुरक्षित लॉगिन और रिकवरी" },
+      "desc": { "en": "Access your dashboard and manage passwords.", "hi": "अपना डैशबोर्ड एक्सेस करें और पासवर्ड प्रबंधित करें।" }
+    },
+    {
+      "id": "upcoming",
+      "icon": "sparkles",
+      "title": { "en": "Upcoming: WhatsApp & Transfer", "hi": "आगामी: व्हाट्सएप और ट्रांसफर" },
+      "desc": { "en": "Discover April features like Sachiv transfers.", "hi": "सचिव ट्रांसफर जैसी अप्रैल की सुविधाओं की खोज करें।" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "heading": { "en": "What is Panchayat Cashbook?", "hi": "पंचायत कैशबुक क्या है?" },
+      "body": [
+        { "en": "Panchayat Cashbook is a specialized, highly secure financial management platform designed exclusively for the administrative needs of Gram Panchayats across Madhya Pradesh.", "hi": "पंचायत कैशबुक एक विशिष्ट, अत्यधिक सुरक्षित वित्तीय प्रबंधन प्लेटफॉर्म है जिसे विशेष रूप से मध्य प्रदेश भर की ग्राम पंचायतों की प्रशासनिक आवश्यकताओं के लिए डिज़ाइन किया गया है।" },
+        { "en": "It digitizes the traditional cashbook process, ensuring accurate tracking of income, expenditure, and generating official certificates. It simplifies audits, ensures transparency, and saves hours of manual administrative labor for Panchayat Sachivs.", "hi": "यह पारंपरिक कैशबुक प्रक्रिया को डिजिटल बनाता है, आय और व्यय की सटीक ट्रैकिंग सुनिश्चित करता है और आधिकारिक प्रमाणपत्र तैयार करता है। यह ऑडिट को सरल बनाता है, पारदर्शिता सुनिश्चित करता है, और पंचायत सचिवों के घंटों के मैन्युअल प्रशासनिक श्रम को बचाता है।" }
+      ]
+    },
+    {
+      "id": "getting-started",
+      "heading": { "en": "Creating Your Account", "hi": "अपना खाता बनाना" },
+      "body": [
+        { "en": "To begin, navigate to the Create Account page. There is also an instructional video tutorial available on the registration page to guide you step-by-step.", "hi": "शुरू करने के लिए, 'खाता बनाएं' पेज पर जाएं। पंजीकरण पेज पर आपको चरण-दर-चरण मार्गदर्शन करने के लिए एक निर्देशात्मक वीडियो ट्यूटोरियल भी उपलब्ध है।" }
+      ],
+      "alert": {
+        "title": { "en": "Crucial: Hindi Name Verification", "hi": "महत्वपूर्ण: हिंदी नाम सत्यापन" },
+        "text": { "en": "When registering, you must enter your Panchayat's exact, correct name in Hindi. This cannot be modified later under any circumstances to prevent data tampering.", "hi": "पंजीकरण करते समय, आपको अपनी पंचायत का सटीक, सही नाम हिंदी में दर्ज करना होगा। डेटा छेड़छाड़ को रोकने के लिए इसे बाद में किसी भी परिस्थिति में बदला नहीं जा सकता है।" }
+      },
+      "steps": [
+        {
+          "title": { "en": "Enter Details", "hi": "विवरण दर्ज करें" },
+          "text": { "en": "Fill in your Email, Name, and official MP Panchayat details.", "hi": "अपना ईमेल, नाम और आधिकारिक म.प्र. पंचायत विवरण भरें।" }
+        },
+        {
+          "title": { "en": "Device Verification", "hi": "उपकरण सत्यापन" },
+          "text": { "en": "You will receive an email. Use the device you want to verify and enter the code sent to you.", "hi": "आपको एक ईमेल प्राप्त होगा। उस उपकरण का उपयोग करें जिसे आप सत्यापित करना चाहते हैं और आपको भेजा गया कोड दर्ज करें।" }
+        },
+        {
+          "title": { "en": "Mobile Number Check", "hi": "मोबाइल नंबर जांच" },
+          "text": { "en": "Your WhatsApp/Mobile number must be unique. If it is already linked to another account, you will receive an 'Already Used' error. On success, your account is activated!", "hi": "आपका व्हाट्सएप/मोबाइल नंबर अद्वितीय होना चाहिए। यदि यह पहले से ही किसी अन्य खाते से जुड़ा है, तो आपको 'पहले से उपयोग में है' त्रुटि मिलेगी। सफलता पर, आपका खाता सक्रिय हो जाता है!" }
+        }
+      ]
+    },
+    {
+      "id": "login-recovery",
+      "heading": { "en": "Secure Login & Password Recovery", "hi": "सुरक्षित लॉगिन और पासवर्ड रिकवरी" },
+      "body": [
+        { "en": "Access your dashboard at any time by navigating to the login page.", "hi": "लॉगिन पेज पर जाकर किसी भी समय अपना डैशबोर्ड एक्सेस करें।" }
+      ],
+      "cards": [
+        {
+          "title": { "en": "Forgot Your Password?", "hi": "अपना पासवर्ड भूल गए?" },
+          "text": { "en": "If you lose your password, click 'Forgot Password' on the login screen. You will receive an OTP securely via your registered email.", "hi": "यदि आप अपना पासवर्ड भूल जाते हैं, तो लॉगिन स्क्रीन पर 'पासवर्ड भूल गए' पर क्लिक करें। आपको अपने पंजीकृत ईमेल के माध्यम से सुरक्षित रूप से एक ओटीपी प्राप्त होगा।" }
+        },
+        {
+          "title": { "en": "WhatsApp Recovery (Upcoming)", "hi": "व्हाट्सएप रिकवरी (आगामी)" },
+          "text": { "en": "Soon, simply send 'forget password' to our official WhatsApp bot. You will instantly receive an OTP or a direct secure link to reset credentials without opening your email.", "hi": "जल्द ही, बस हमारे आधिकारिक व्हाट्सएप बॉट को 'पासवर्ड भूल गए' भेजें। आपको अपना ईमेल खोले बिना तुरंत एक ओटीपी या क्रेडेंशियल रीसेट करने के लिए एक सीधा सुरक्षित लिंक प्राप्त होगा।" }
+        }
+      ]
+    },
+    {
+      "id": "upcoming",
+      "heading": { "en": "Upcoming April Features", "hi": "आगामी अप्रैल सुविधाएँ" },
+      "body": [
+        { "en": "We are constantly evolving to serve you better. Here are the major features arriving in April:", "hi": "हम आपकी बेहतर सेवा के लिए लगातार विकसित हो रहे हैं। अप्रैल में आने वाली प्रमुख सुविधाएँ यहाँ दी गई हैं:" }
+      ],
+      "features": [
+        {
+          "title": { "en": "Sachiv Account & Mobile Transfer", "hi": "सचिव खाता और मोबाइल ट्रांसफर" },
+          "text": { "en": "When a new Panchayat Sachiv takes over, you can securely transfer the account, email, and mobile number. Both the old and new Sachiv must verify the transfer. The system generates a protocol log for the Admin. Finalized within 48 hours.", "hi": "जब नया पंचायत सचिव पदभार ग्रहण करता है, तो आप खाता, ईमेल और मोबाइल नंबर सुरक्षित रूप से ट्रांसफर कर सकते हैं। पुराने और नए दोनों सचिवों को ट्रांसफर का सत्यापन करना होगा। सिस्टम व्यवस्थापक के लिए एक प्रोटोकॉल लॉग जनरेट करता है। 48 घंटों के भीतर अंतिम रूप दिया गया।" }
+        },
+        {
+          "title": { "en": "Instant Cashbook Downloads via WhatsApp", "hi": "व्हाट्सएप के माध्यम से तुरंत कैशबुक डाउनलोड" },
+          "text": { "en": "Need your Income-Expenditure certificates or front pages instantly? Use the new 'Send' button on the dashboard to email them, OR just message our WhatsApp bot. Supported commands: cashbook 24-25, 2024-25, cb24-25, cb24.", "hi": "क्या आपको तुरंत अपने आय-व्यय प्रमाणपत्र या मुखपृष्ठ चाहिए? उन्हें ईमेल करने के लिए डैशबोर्ड पर नए 'भेजें' बटन का उपयोग करें, या बस हमारे व्हाट्सएप बॉट को संदेश भेजें। समर्थित कमांड: cashbook 24-25, 2024-25, cb24-25, cb24." }
+        },
+        {
+          "title": { "en": "AI Contextual WhatsApp Bot", "hi": "AI प्रासंगिक व्हाट्सएप बॉट" },
+          "text": { "en": "You will be able to ask the WhatsApp bot direct questions regarding your panchayat data, and it will respond intelligently based on your financial context and account history.", "hi": "आप व्हाट्सएप बॉट से अपने पंचायत डेटा के संबंध में सीधे प्रश्न पूछ सकेंगे, और यह आपके वित्तीय संदर्भ और खाता इतिहास के आधार पर बुद्धिमानी से प्रतिक्रिया देगा।" }
+        }
+      ]
+    }
+  ]
+}

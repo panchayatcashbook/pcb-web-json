@@ -1,0 +1,104 @@
+{
+  "name": "Panchayat Cashbook",
+  "logo": "https://s3.panchayatcashbook.in/static-file-serve/panchayatcashbook.jpg",
+  "emails": { "contact": "contact@panchayatcashbook.in", "support": "support@panchayatcashbook.in" },
+  "whatsapp": "https://wa.me/message/4MTVLH6PKJQGD1",
+  "seo": {
+    "title": { "en": "Panchayat Cashbook | Digital cashbook for Gram Panchayats", "hi": "पंचायत कैशबुक | ग्राम पंचायतों के लिए डिजिटल कैशबुक" },
+    "description": {
+      "en": "Generate accurate cashbooks, remove calculation errors and track every financial year. Built for Gram Panchayats of Madhya Pradesh.",
+      "hi": "सटीक कैशबुक बनाइए, गणना की गलतियाँ खत्म कीजिए और हर वित्तीय वर्ष का रिकॉर्ड रखिए। मध्य प्रदेश की ग्राम पंचायतों के लिए।"
+    }
+  },
+  "nav": [
+    { "href": "/", "label": { "en": "Home", "hi": "होम" } },
+    { "href": "/about", "label": { "en": "About", "hi": "हमारे बारे में" } },
+    { "href": "/features", "label": { "en": "Features", "hi": "विशेषताएँ" } },
+    { "href": "/docs", "label": { "en": "Docs", "hi": "डॉक्यूमेंटेशन" } },
+    { "href": "/faq", "label": { "en": "FAQ", "hi": "सामान्य प्रश्न" } },
+    { "href": "/contact", "label": { "en": "Contact", "hi": "संपर्क" } }
+  ],
+  "login": { "en": "Login", "hi": "लॉगिन" },
+  "create": { "en": "Create account", "hi": "खाता बनाएँ" },
+"home": {
+    "kicker": {
+      "en": "Built for Gram Panchayats of Madhya Pradesh",
+      "hi": "मध्य प्रदेश की ग्राम पंचायतों के लिए निर्मित"
+    },
+    "fyBadge": {
+      "en": "🎯 FY 2025-26 Ready",
+      "hi": "🎯 वित्तीय वर्ष 2025-26 के लिए तैयार"
+    },
+    "title": {
+      "en": "Smart Financial Management for Gram Panchayats",
+      "hi": "ग्राम पंचायतों के लिए स्मार्ट वित्तीय प्रबंधन"
+    },
+    "subtitle": {
+      "en": "Manage every financial year with confidence. Generate accurate cashbooks, eliminate manual calculation errors, and create government-ready reports—all from one secure platform.",
+      "hi": "हर वित्तीय वर्ष का प्रबंधन आत्मविश्वास के साथ करें। सटीक कैशबुक बनाएं, मैनुअल गणना की त्रुटियों को समाप्त करें, और एक सुरक्षित प्लेटफ़ॉर्म से सरकारी मानकों के अनुसार रिपोर्ट तैयार करें।"
+    },
+    "trustPoints": [
+      {
+        "id": "privacy",
+        "title": {
+          "en": "Private Server Storage",
+          "hi": "प्राइवेट सर्वर स्टोरेज"
+        },
+        "desc": {
+          "en": "Your panchayat's financial data is kept completely private and safely stored exclusively on our own servers.",
+          "hi": "आपकी पंचायत का वित्तीय डेटा पूरी तरह से निजी रखा जाता है और विशेष रूप से हमारे स्वयं के सर्वर पर सुरक्षित रहता है।"
+        }
+      },
+      {
+        "id": "reports",
+        "title": {
+          "en": "Automated Reports",
+          "hi": "स्वचालित रिपोर्ट जनरेशन"
+        },
+        "desc": {
+          "en": "Generate accurate cashbooks and reports in just a few clicks, saving hours of manual calculations.",
+          "hi": "मैनुअल गणना के घंटों को बचाते हुए, कुछ ही क्लिक में सटीक कैशबुक और रिपोर्ट तैयार करें।"
+        }
+      },
+      {
+        "id": "built",
+        "title": {
+          "en": "Dedicated to MP Panchayats",
+          "hi": "म.प्र. पंचायतों को समर्पित"
+        },
+        "desc": {
+          "en": "Purpose-built to streamline accounting and financial workflows specifically for local governance.",
+          "hi": "स्थानीय शासन के लिए विशेष रूप से अकाउंटिंग और वित्तीय वर्कफ़्लो को आसान बनाने के लिए निर्मित।"
+        }
+      }
+    ],
+    "ctaTitle": {
+      "en": "Ready to Simplify Your Panchayat Accounting?",
+      "hi": "क्या आप अपनी पंचायत का लेखा-जोखा आसान बनाना चाहते हैं?"
+    },
+    "ctaText": {
+      "en": "Create your Panchayat Cashbook account in just a few minutes and start managing your financial records with confidence.",
+      "hi": "कुछ ही मिनटों में अपना पंचायत कैशबुक खाता बनाएं और अपने वित्तीय रिकॉर्ड का सुरक्षित एवं आसान प्रबंधन शुरू करें।"
+    }
+  },
+  "footer": {
+    "tagline": { "en": "Modern, seamless financial management for local governance.", "hi": "स्थानीय शासन के लिए आधुनिक और सरल वित्तीय प्रबंधन।" },
+    "legal": [
+      { "href": "/privacy-policy", "label": { "en": "Privacy Policy", "hi": "गोपनीयता नीति" } },
+      { "href": "/terms-of-service", "label": { "en": "Terms of Service", "hi": "सेवा की शर्तें" } },
+      { "href": "/refund-policy", "label": { "en": "Refund Policy", "hi": "रिफंड नीति" } }
+    ],
+    "location": { "en": "Mandsaur, Madhya Pradesh, India", "hi": "मंदसौर, मध्य प्रदेश, भारत" },
+    "rights": { "en": "All rights reserved.", "hi": "सर्वाधिकार सुरक्षित।" },
+    "made": { "en": "Made with ❤️ in India", "hi": "भारत में ❤️ से बनाया गया" }
+  },
+  "ui": {
+    "pages": { "en": "Pages", "hi": "पेज" },
+    "legal": { "en": "Legal", "hi": "कानूनी" },
+    "contact": { "en": "Contact", "hi": "संपर्क" },
+    "updated": { "en": "Last updated", "hi": "अंतिम अपडेट" },
+    "close": { "en": "Close", "hi": "बंद करें" },
+    "visit": { "en": "Visit website", "hi": "वेबसाइट देखें" },
+    "allFeatures": { "en": "See all features", "hi": "सभी विशेषताएँ देखें" }
+  }
+}

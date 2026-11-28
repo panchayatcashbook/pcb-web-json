@@ -1,0 +1,51 @@
+{
+  "title": { "en": "Let's Connect", "hi": "आइए जुड़ें" },
+  "intro": { 
+    "en": "Whether you want to discuss a project, need support for Panchayat Cashbook, or just want to say hi, my inbox is always open.", 
+    "hi": "चाहे आपको पंचायत कैशबुक के लिए सहायता चाहिए, किसी प्रोजेक्ट पर चर्चा करनी हो, या बस नमस्ते कहना हो, हमारा इनबॉक्स हमेशा खुला है।" 
+  },
+  "items": [
+    { 
+      "id": "support",
+      "label": { "en": "Technical Support", "hi": "तकनीकी सहायता" },
+      "desc": { "en": "Panchayat Cashbook help", "hi": "पंचायत कैशबुक सहायता" },
+      "value": "support@panchayatcashbook.in", 
+      "href": "mailto:support@panchayatcashbook.in" 
+    },
+    { 
+      "id": "general",
+      "label": { "en": "General Inquiries", "hi": "सामान्य पूछताछ" },
+      "desc": { "en": "Panchayat Cashbook contact", "hi": "पंचायत कैशबुक संपर्क" },
+      "value": "contact@panchayatcashbook.in", 
+      "href": "mailto:contact@panchayatcashbook.in" 
+    },
+    { 
+      "id": "whatsapp",
+      "label": { "en": "Panchayat Cashbook", "hi": "पंचायत कैशबुक" },
+      "desc": { "en": "Direct WhatsApp support", "hi": "सीधा व्हाट्सएप सपोर्ट" },
+      "value": { "en": "Chat on WhatsApp", "hi": "व्हाट्सएप पर चैट करें" }, 
+      "href": "https://wa.me/message/4MTVLH6PKJQGD1" 
+    },
+    { 
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "desc": { "en": "Let's connect professionally", "hi": "आइए पेशेवर रूप से जुड़ें" },
+      "value": "@ramanlohar", 
+      "href": "https://linkedin.com/in/ramanlohar" 
+    },
+    { 
+      "id": "github",
+      "label": "GitHub",
+      "desc": { "en": "Check out my latest projects", "hi": "मेरे नवीनतम प्रोजेक्ट्स देखें" },
+      "value": "@ramanlohar", 
+      "href": "https://github.com/ramanlohar" 
+    },
+    { 
+      "id": "location",
+      "label": { "en": "Location", "hi": "पता" },
+      "desc": { "en": "Our registered office", "hi": "हमारा पंजीकृत कार्यालय" },
+      "value": { "en": "Madhya Pradesh, India", "hi": "मध्य प्रदेश, भारत" },
+      "href": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": { "en": "Privacy Policy", "hi": "गोपनीयता नीति" },
+  "intro": { "en": "How Panchayat Cashbook collects, uses and securely hosts your information.", "hi": "पंचायत कैशबुक आपकी जानकारी कैसे एकत्र, उपयोग और सुरक्षित रखता है।" },
+  "updated": "March 9, 2026",
+  "sections": [
+    { "id": "collect", "heading": "Information we collect", "list": ["Account data: name, email, phone number and credentials.", "Administrative data: panchayat name, district, state and jurisdiction details.", "Financial records: transactions, receipts, vouchers and balance sheets you enter.", "Communications: messages you send to our support team.", "Device, usage and log data: IP address, browser, operating system, access times and error reports."] },
+    { "id": "use", "heading": "How we use your data", "list": ["To provide, operate and maintain your account.", "To process and securely store your financial entries.", "To provide support and respond to technical issues.", "To send security alerts, updates and maintenance notices.", "To detect and prevent fraud, unauthorised access and illegal activity."] },
+    { "id": "storage", "heading": "Data storage", "body": ["We do not use public cloud providers such as AWS, Google Cloud or Azure. Panchayat Cashbook runs entirely on our privately managed, dedicated servers, so your data stays within infrastructure we directly control."] },
+    { "id": "sharing", "heading": "Sharing and disclosure", "body": ["We do not sell, rent or share your personal or financial data with third parties, except:"], "list": ["When required by law, court order or government request, such as official audits.", "In a merger, acquisition or sale of assets, subject to standard confidentiality."] },
+    { "id": "security", "heading": "Security and maintenance", "body": ["We use SSL/TLS encryption for data in transit and role-based access controls on our servers. Because we run our own servers, we perform periodic maintenance that may cause temporary downtime. We schedule major work off-peak and try to notify you in advance by email or in-app announcement. See our Terms of Service for details."] },
+    { "id": "retention", "heading": "Data retention", "body": ["We keep your data while your account is active or as needed to provide the Service. If you close your account, we delete or anonymise your data within 90 days, except what we must keep for legal obligations, disputes and enforcing agreements."] },
+    { "id": "cookies", "heading": "Cookies", "list": ["Session cookies keep you securely logged in.", "Preference cookies remember settings such as your language."], "body": ["You can block cookies in your browser, but some parts of the Service may stop working."] },
+    { "id": "rights", "heading": "Your rights", "list": ["Access a copy of the personal data we hold.", "Correct inaccurate or incomplete information.", "Request deletion of your account and data.", "Export your ledgers as CSV or PDF from the dashboard at any time."] },
+    { "id": "contact", "heading": "Contact", "body": ["Privacy questions or requests: contact@panchayatcashbook.in or support@panchayatcashbook.in."] }
+  ]
+}

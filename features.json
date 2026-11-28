@@ -1,0 +1,49 @@
+{
+  "title": { 
+    "en": "Platform Features", 
+    "hi": "प्लेटफ़ॉर्म की विशेषताएँ" 
+  },
+  "intro": { 
+    "en": "Everything a Panchayat Sachiv needs for accurate, auditable, and modern financial management.", 
+    "hi": "सटीक, ऑडिट-रेडी और आधुनिक वित्तीय प्रबंधन के लिए पंचायत सचिव की हर जरूरत का समाधान।" 
+  },
+  "items": [
+    {
+      "id": "financial-year",
+      "title": { "en": "Multi-Financial Year Support", "hi": "बहु-वित्तीय वर्ष समर्थन" },
+      "desc": { "en": "Maintain separate records for multiple financial years and switch between them instantly without losing context.", "hi": "कई वित्तीय वर्षों के लिए अलग-अलग रिकॉर्ड बनाए रखें और बिना डेटा खोए तुरंत उनके बीच स्विच करें।" }
+    },
+    {
+      "id": "mnrega",
+      "title": { "en": "MNREGA Records Integration", "hi": "मनरेगा रिकॉर्ड्स एकीकरण" },
+      "desc": { "en": "Dedicated modules to track and manage MNREGA financial records and expenditures accurately for your Panchayat.", "hi": "अपनी पंचायत के लिए मनरेगा के वित्तीय रिकॉर्ड और खर्चों को सटीक रूप से ट्रैक और प्रबंधित करने के लिए समर्पित मॉड्यूल।" }
+    },
+    {
+      "id": "registers",
+      "title": { "en": "Seven Registers Management", "hi": "सात रजिस्टर प्रबंधन" },
+      "desc": { "en": "Digitally maintain all 7 mandatory Panchayat registers with automated data flow and zero calculation errors.", "hi": "स्वचालित डेटा प्रवाह और बिना किसी गणना त्रुटि के सभी 7 अनिवार्य पंचायत रजिस्टरों का डिजिटल रूप से रखरखाव करें।" }
+    },
+    {
+      "id": "population",
+      "title": { "en": "Population Record Management", "hi": "जनसंख्या रिकॉर्ड प्रबंधन" },
+      "desc": { "en": "Organize and track Panchayat population demographics securely to assist in localized planning and governance.", "hi": "स्थानीय योजना और शासन में सहायता के लिए पंचायत की जनसंख्या जनसांख्यिकी को सुरक्षित रूप से व्यवस्थित और ट्रैक करें।" }
+    },
+    {
+      "id": "pdf",
+      "title": { "en": "1-Click PDF Reports", "hi": "1-क्लिक PDF रिपोर्ट" },
+      "desc": { "en": "Export official certificates, front pages, and complete cashbooks as audit-ready PDF files instantly.", "hi": "आधिकारिक प्रमाणपत्र, मुखपृष्ठ और संपूर्ण कैशबुक को ऑडिट के लिए तैयार PDF फ़ाइलों के रूप में तुरंत डाउनलोड करें।" }
+    },
+    {
+      "id": "security",
+      "title": { "en": "Secure Session Management", "hi": "सुरक्षित सेशन प्रबंधन" },
+      "desc": { "en": "Bank-grade session security and encrypted private servers ensure your Panchayat's data cannot be tampered with.", "hi": "बैंक-ग्रेड सेशन सुरक्षा और एन्क्रिप्टेड निजी सर्वर यह सुनिश्चित करते हैं कि आपकी पंचायत के डेटा के साथ छेड़छाड़ नहीं की जा सकती।" }
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "whatsapp",
+      "title": { "en": "WhatsApp Access & Alerts", "hi": "व्हाट्सएप एक्सेस और अलर्ट" },
+      "desc": { "en": "Access essential account summaries and receive instant notifications directly on your registered WhatsApp number.", "hi": "अपने पंजीकृत व्हाट्सएप नंबर पर सीधे आवश्यक खाता सारांश एक्सेस करें और तुरंत सूचनाएं प्राप्त करें।" }
+    }
+  ]
+}

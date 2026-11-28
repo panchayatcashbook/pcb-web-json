@@ -1,0 +1,38 @@
+{
+  "title": { "en": "Frequently asked questions", "hi": "अक्सर पूछे जाने वाले प्रश्न" },
+  "intro": { "en": "Quick answers to common questions about managing your Panchayat records.", "hi": "पंचायत रिकॉर्ड प्रबंधित करने के बारे में सामान्य प्रश्नों के त्वरित उत्तर।" },
+  "items": [
+    { 
+      "q": { "en": "Why can't I change my Panchayat's Hindi name?", "hi": "मैं पंचायत का हिन्दी नाम क्यों नहीं बदल सकता?" }, 
+      "a": { "en": "The Hindi name is locked after registration to prevent data tampering. Enter it exactly and correctly when you create the account.", "hi": "छेड़छाड़ रोकने के लिए पंजीकरण के बाद हिन्दी नाम लॉक हो जाता है। खाता बनाते समय इसे बिल्कुल सही दर्ज करें।" } 
+    },
+    { 
+      "q": { "en": "Can I manage records for multiple financial years?", "hi": "क्या मैं कई वित्तीय वर्षों के रिकॉर्ड प्रबंधित कर सकता हूँ?" }, 
+      "a": { "en": "Yes, you can easily switch between different financial years from your dashboard. The system keeps each year's ledgers and cashbooks completely separate.", "hi": "हाँ, आप अपने डैशबोर्ड से अलग-अलग वित्तीय वर्षों के बीच आसानी से स्विच कर सकते हैं। सिस्टम हर साल के बही-खाते और कैशबुक पूरी तरह से अलग रखता है।" } 
+    },
+    { 
+      "q": { "en": "Does the platform support MNREGA financial tracking?", "hi": "क्या प्लेटफ़ॉर्म मनरेगा वित्तीय ट्रैकिंग का समर्थन करता है?" }, 
+      "a": { "en": "Yes, we have dedicated modules specifically designed to track and manage MNREGA-related expenditures and records accurately.", "hi": "हाँ, हमारे पास विशेष रूप से मनरेगा से संबंधित खर्चों और रिकॉर्ड्स को सटीक रूप से ट्रैक और प्रबंधित करने के लिए समर्पित मॉड्यूल हैं।" } 
+    },
+    { 
+      "q": { "en": "What does 'Mobile number already used' mean?", "hi": "'मोबाइल नंबर पहले से उपयोग में है' का क्या मतलब है?" }, 
+      "a": { "en": "Each WhatsApp/mobile number can be linked to one account only. If it is already linked to another account, use a different number.", "hi": "हर WhatsApp/मोबाइल नंबर केवल एक खाते से जुड़ सकता है। यदि वह पहले से किसी खाते से जुड़ा है, तो दूसरा नंबर उपयोग करें।" } 
+    },
+    { 
+      "q": { "en": "Is my Panchayat data secure and private?", "hi": "क्या मेरी पंचायत का डेटा सुरक्षित और निजी है?" }, 
+      "a": { "en": "Absolutely. Your data is encrypted and hosted on our own dedicated private servers. Only authorized users with your login credentials can access your records.", "hi": "बिल्कुल। आपका डेटा एन्क्रिप्टेड है और हमारे स्वयं के समर्पित निजी सर्वर पर होस्ट किया गया है। केवल आपके लॉगिन क्रेडेंशियल वाले अधिकृत उपयोगकर्ता ही आपके रिकॉर्ड तक पहुंच सकते हैं।" } 
+    },
+    { 
+      "q": { "en": "How do I download reports and certificates?", "hi": "रिपोर्ट और प्रमाणपत्र कैसे डाउनलोड करें?" }, 
+      "a": { "en": "Open your dashboard and export your cashbook ledgers, front pages, and income-expenditure certificates as CSV or PDF files instantly.", "hi": "डैशबोर्ड खोलें और अपनी कैशबुक, मुखपृष्ठ और आय-व्यय प्रमाणपत्रों को तुरंत CSV या PDF फ़ाइलों के रूप में निर्यात करें।" } 
+    },
+    { 
+      "q": { "en": "I forgot my password. What should I do?", "hi": "मैं पासवर्ड भूल गया, क्या करूँ?" }, 
+      "a": { "en": "Click 'Forgot Password' on the login page. A one-time password (OTP) will be sent securely to your registered email address.", "hi": "लॉगिन पेज पर 'पासवर्ड भूल गए' पर क्लिक करें। आपके पंजीकृत ईमेल पते पर सुरक्षित रूप से एक वन-टाइम पासवर्ड (OTP) भेजा जाएगा।" } 
+    },
+    { 
+      "q": { "en": "How do we transfer an account to a new Sachiv?", "hi": "नए सचिव को खाता कैसे सौंपें?" }, 
+      "a": { "en": "Account transfer is an upcoming feature. Both the old and new Sachiv will verify the transfer, and it will be finalised within 48 hours to ensure a secure transition.", "hi": "खाता ट्रांसफर आने वाली सुविधा है। पुराने और नए सचिव दोनों सत्यापन करेंगे और सुरक्षित संक्रमण सुनिश्चित करने के लिए ट्रांसफर 48 घंटे में पूरा होगा।" } 
+    }
+  ]
+}

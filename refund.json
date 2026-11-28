@@ -1,0 +1,11 @@
+{
+  "title": { "en": "Refund Policy", "hi": "रिफंड नीति" },
+  "intro": { "en": "PLACEHOLDER: replace this text with your real refund terms before publishing.", "hi": "" },
+  "updated": "March 9, 2026",
+  "sections": [
+    { "id": "overview", "heading": "Overview", "body": ["If you pay for Panchayat Cashbook, this page explains when a refund is possible. [Describe your plans or charges here.]"] },
+    { "id": "eligibility", "heading": "Eligibility", "body": ["[State when refunds are allowed, for example within X days of payment or for duplicate payments.]"] },
+    { "id": "request", "heading": "How to request a refund", "body": ["Email support@panchayatcashbook.in with your panchayat name, registered email and payment details."] },
+    { "id": "timeline", "heading": "Processing time", "body": ["[State how long approved refunds take to reach the original payment method.]"] }
+  ]
+}
