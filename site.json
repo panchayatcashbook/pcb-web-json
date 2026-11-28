@@ -1,6 +1,6 @@
 {
   "name": "Panchayat Cashbook",
-  "logo": "https://s3.panchayatcashbook.in/static-file-serve/panchayatcashbook.jpg",
+  "logo": "https://cdn.jsdelivr.net/gh/panchayatcashbook/pcb-web-json@main/panchayatcashbook.jpg",
   "emails": { "contact": "contact@panchayatcashbook.in", "support": "support@panchayatcashbook.in" },
   "whatsapp": "https://wa.me/message/4MTVLH6PKJQGD1",
   "seo": {
